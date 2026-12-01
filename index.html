@@ -1,16 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SkillBridge – Student Skill Gap Analyzer</title>
-  <link
-    rel="icon"
-    type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%235b4cf5'/%3E%3Cstop offset='100%25' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='40' height='40' rx='11' fill='url(%23g)'/%3E%3Crect x='9' y='21' width='4.2' height='9.5' rx='2.1' fill='%23c7d2fe'/%3E%3Crect x='17.9' y='16.5' width='4.2' height='14' rx='2.1' fill='%23ffffff' fill-opacity='0.9'/%3E%3Crect x='26.8' y='11.5' width='4.2' height='19' rx='2.1' fill='%23ffffff'/%3E%3Cpath d='M11.1 19.2 Q20 8.2 28.9 10.2' fill='none' stroke='%232dd4bf' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='11.1' cy='19.2' r='2.1' fill='%232dd4bf'/%3E%3Ccircle cx='28.9' cy='10.2' r='2.5' fill='%23ffffff' stroke='%232dd4bf' stroke-width='1.5'/%3E%3C/svg%3E"
-  />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%235b4cf5'/%3E%3Cstop offset='100%25' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='40' height='40' rx='11' fill='url(%23g)'/%3E%3Crect x='9' y='21' width='4.2' height='9.5' rx='2.1' fill='%23c7d2fe'/%3E%3Crect x='17.9' y='16.5' width='4.2' height='14' rx='2.1' fill='%23ffffff' fill-opacity='0.9'/%3E%3Crect x='26.8' y='11.5' width='4.2' height='19' rx='2.1' fill='%23ffffff'/%3E%3Cpath d='M11.1 19.2 Q20 8.2 28.9 10.2' fill='none' stroke='%232dd4bf' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='11.1' cy='19.2' r='2.1' fill='%232dd4bf'/%3E%3Ccircle cx='28.9' cy='10.2' r='2.5' fill='%23ffffff' stroke='%232dd4bf' stroke-width='1.5'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
   <div class="app-frame">
     <div class="app-shell">
@@ -25,17 +24,17 @@
               <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <defs>
                   <linearGradient id="sbLogoGradSidebar" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#5b4cf5"/>
-                    <stop offset="100%" stop-color="#7c3aed"/>
+                    <stop offset="0%" stop-color="#5b4cf5" />
+                    <stop offset="100%" stop-color="#7c3aed" />
                   </linearGradient>
                 </defs>
-                <rect width="40" height="40" rx="11" fill="url(#sbLogoGradSidebar)"/>
-                <rect x="9" y="21" width="4.2" height="9.5" rx="2.1" fill="#c7d2fe"/>
-                <rect x="17.9" y="16.5" width="4.2" height="14" rx="2.1" fill="#ffffff" fill-opacity="0.9"/>
-                <rect x="26.8" y="11.5" width="4.2" height="19" rx="2.1" fill="#ffffff"/>
-                <path d="M11.1 19.2 Q20 8.2 28.9 10.2" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round"/>
-                <circle cx="11.1" cy="19.2" r="2.1" fill="#2dd4bf"/>
-                <circle cx="28.9" cy="10.2" r="2.5" fill="#ffffff" stroke="#2dd4bf" stroke-width="1.5"/>
+                <rect width="40" height="40" rx="11" fill="url(#sbLogoGradSidebar)" />
+                <rect x="9" y="21" width="4.2" height="9.5" rx="2.1" fill="#c7d2fe" />
+                <rect x="17.9" y="16.5" width="4.2" height="14" rx="2.1" fill="#ffffff" fill-opacity="0.9" />
+                <rect x="26.8" y="11.5" width="4.2" height="19" rx="2.1" fill="#ffffff" />
+                <path d="M11.1 19.2 Q20 8.2 28.9 10.2" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round" />
+                <circle cx="11.1" cy="19.2" r="2.1" fill="#2dd4bf" />
+                <circle cx="28.9" cy="10.2" r="2.5" fill="#ffffff" stroke="#2dd4bf" stroke-width="1.5" />
               </svg>
             </span>
             <span class="brand-text">
@@ -43,12 +42,7 @@
               <small>Student Analyzer</small>
             </span>
           </a>
-          <button
-            type="button"
-            class="sidebar-close"
-            id="sidebarClose"
-            aria-label="Close navigation menu"
-          >
+          <button type="button" class="sidebar-close" id="sidebarClose" aria-label="Close navigation menu">
             &times;
           </button>
         </div>
@@ -56,8 +50,9 @@
         <nav class="sidebar-nav" id="mainNav" aria-label="Main sections">
           <button type="button" class="nav-link active" data-section="dashboard">
             <span class="nav-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z"/>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z" />
               </svg>
             </span>
             <span class="nav-label">Overview</span>
@@ -65,9 +60,10 @@
 
           <button type="button" class="nav-link" data-section="profile">
             <span class="nav-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="8" r="4"/>
-                <path d="M4 20a8 8 0 0 1 16 0"/>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20a8 8 0 0 1 16 0" />
               </svg>
             </span>
             <span class="nav-label">Student Profile</span>
@@ -75,9 +71,10 @@
 
           <button type="button" class="nav-link" data-section="career">
             <span class="nav-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="7" width="18" height="13" rx="2"/>
-                <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="7" width="18" height="13" rx="2" />
+                <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
               </svg>
             </span>
             <span class="nav-label">Career Goal</span>
@@ -85,10 +82,11 @@
 
           <button type="button" class="nav-link" data-section="assessment">
             <span class="nav-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="9"/>
-                <circle cx="12" cy="12" r="4"/>
-                <path d="M12 3v2M12 19v2M3 12h2M19 12h2"/>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 3v2M12 19v2M3 12h2M19 12h2" />
               </svg>
             </span>
             <span class="nav-label">Skill Assessment</span>
@@ -96,19 +94,32 @@
 
           <button type="button" class="nav-link" data-section="analysis">
             <span class="nav-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 3v18h18"/>
-                <path d="m7 14 4-4 4 3 5-6"/>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18" />
+                <path d="m7 14 4-4 4 3 5-6" />
               </svg>
             </span>
             <span class="nav-label">Skill Gap</span>
           </button>
 
           <button type="button" class="nav-link" data-section="roadmap">
+            <button type="button" class="nav-link" data-section="ai-assistant">
+              <span class="nav-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v3M12 18v3M3 12h3M18 12h3" />
+                  <path d="m5.6 5.6 2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1" />
+                  <circle cx="12" cy="12" r="5" />
+                </svg>
+              </span>
+              <span class="nav-label">AI Career Assistant</span>
+            </button>
             <span class="nav-icon" aria-hidden="true">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/>
-                <path d="M9 3v15M15 6v15"/>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z" />
+                <path d="M9 3v15M15 6v15" />
               </svg>
             </span>
             <span class="nav-label">Learning Path</span>
@@ -119,7 +130,8 @@
           <div class="sidebar-promo-card">
             <div class="promo-crown" aria-hidden="true">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 2 15.09 8.26 22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/>
+                <path
+                  d="M12 2 15.09 8.26 22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z" />
               </svg>
             </div>
             <strong>Student Community</strong>
@@ -135,14 +147,8 @@
       <div class="workspace">
         <header class="topbar">
           <div class="topbar-left">
-            <button
-              type="button"
-              class="menu-toggle"
-              id="menuToggle"
-              aria-label="Open navigation menu"
-              aria-expanded="false"
-              aria-controls="sidebar"
-            >
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation menu"
+              aria-expanded="false" aria-controls="sidebar">
               <span></span>
               <span></span>
               <span></span>
@@ -152,17 +158,17 @@
                 <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <defs>
                     <linearGradient id="sbLogoGradMobile" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-                      <stop offset="0%" stop-color="#5b4cf5"/>
-                      <stop offset="100%" stop-color="#7c3aed"/>
+                      <stop offset="0%" stop-color="#5b4cf5" />
+                      <stop offset="100%" stop-color="#7c3aed" />
                     </linearGradient>
                   </defs>
-                  <rect width="40" height="40" rx="11" fill="url(#sbLogoGradMobile)"/>
-                  <rect x="9" y="21" width="4.2" height="9.5" rx="2.1" fill="#c7d2fe"/>
-                  <rect x="17.9" y="16.5" width="4.2" height="14" rx="2.1" fill="#ffffff" fill-opacity="0.9"/>
-                  <rect x="26.8" y="11.5" width="4.2" height="19" rx="2.1" fill="#ffffff"/>
-                  <path d="M11.1 19.2 Q20 8.2 28.9 10.2" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round"/>
-                  <circle cx="11.1" cy="19.2" r="2.1" fill="#2dd4bf"/>
-                  <circle cx="28.9" cy="10.2" r="2.5" fill="#ffffff" stroke="#2dd4bf" stroke-width="1.5"/>
+                  <rect width="40" height="40" rx="11" fill="url(#sbLogoGradMobile)" />
+                  <rect x="9" y="21" width="4.2" height="9.5" rx="2.1" fill="#c7d2fe" />
+                  <rect x="17.9" y="16.5" width="4.2" height="14" rx="2.1" fill="#ffffff" fill-opacity="0.9" />
+                  <rect x="26.8" y="11.5" width="4.2" height="19" rx="2.1" fill="#ffffff" />
+                  <path d="M11.1 19.2 Q20 8.2 28.9 10.2" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round" />
+                  <circle cx="11.1" cy="19.2" r="2.1" fill="#2dd4bf" />
+                  <circle cx="28.9" cy="10.2" r="2.5" fill="#ffffff" stroke="#2dd4bf" stroke-width="1.5" />
                 </svg>
               </span>
               <span class="mobile-brand-name">Skill<span>Bridge</span></span>
@@ -176,27 +182,26 @@
           </div>
 
           <div class="topbar-right">
-            <button type="button" class="topbar-pill" id="topbarProfileBtn" data-go="profile" title="Edit student profile">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="4" width="18" height="18" rx="2"/>
-                <path d="M16 2v4M8 2v4M3 10h18"/>
+            <button type="button" class="topbar-pill" id="topbarProfileBtn" data-go="profile"
+              title="Edit student profile">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
               </svg>
               <span id="topbarStudentChip">Guest Student</span>
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                <path d="m6 9 6 6 6-6"/>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
               </svg>
             </button>
 
-            <button
-              type="button"
-              class="topbar-icon-btn"
-              data-go="analysis"
-              title="View Skill Gap Analysis"
-              aria-label="View Skill Gap Analysis"
-            >
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
-                <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+            <button type="button" class="topbar-icon-btn" data-go="analysis" title="View Skill Gap Analysis"
+              aria-label="View Skill Gap Analysis">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                <path d="M13.73 21a2 2 0 0 1-3.46 0" />
               </svg>
               <span class="notify-dot" id="notifyDot" aria-hidden="true"></span>
             </button>
@@ -212,9 +217,10 @@
               <article class="kpi-card">
                 <div class="kpi-head">
                   <span class="kpi-label">Readiness Score</span>
-                  <svg class="kpi-spark" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="M3 17l6-6 4 4 8-8"/>
-                    <path d="M17 7h4v4"/>
+                  <svg class="kpi-spark" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" aria-hidden="true">
+                    <path d="M3 17l6-6 4 4 8-8" />
+                    <path d="M17 7h4v4" />
                   </svg>
                 </div>
                 <div class="kpi-body">
@@ -247,10 +253,11 @@
                     <span class="kpi-status status-green" id="kpiSkillsSub">Core role skills</span>
                   </div>
                   <div class="kpi-badge-icon badge-blue" aria-hidden="true">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="m12 2 9 4.5-9 4.5L3 6.5 12 2Z"/>
-                      <path d="m3 12 9 4.5 9-4.5"/>
-                      <path d="m3 17.5 9 4.5 9-4.5"/>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m12 2 9 4.5-9 4.5L3 6.5 12 2Z" />
+                      <path d="m3 12 9 4.5 9-4.5" />
+                      <path d="m3 17.5 9 4.5 9-4.5" />
                     </svg>
                   </div>
                 </div>
@@ -269,10 +276,11 @@
                     <span class="kpi-status status-green" id="kpiOnTrackSub">Complete skill check</span>
                   </div>
                   <div class="kpi-badge-icon badge-green" aria-hidden="true">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <rect x="3" y="6" width="18" height="13" rx="2"/>
-                      <path d="M16 12h2"/>
-                      <path d="M7 10h5"/>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="6" width="18" height="13" rx="2" />
+                      <path d="M16 12h2" />
+                      <path d="M7 10h5" />
                     </svg>
                   </div>
                 </div>
@@ -291,13 +299,14 @@
                     <span class="kpi-status status-indigo" id="kpiRoadmapSub">On Track</span>
                   </div>
                   <div class="kpi-badge-icon badge-amber" aria-hidden="true">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
-                      <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
-                      <path d="M4 22h16"/>
-                      <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20 7 22"/>
-                      <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20 17 22"/>
-                      <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                      <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                      <path d="M4 22h16" />
+                      <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20 7 22" />
+                      <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20 17 22" />
+                      <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
                     </svg>
                   </div>
                 </div>
@@ -328,8 +337,9 @@
                     <button type="button" class="link-btn" data-go="analysis">View all</button>
                     <button type="button" class="chip-select-btn" id="dashRoleSwitchBtn" data-go="career">
                       <span id="dashChartRoleLabel">Frontend Dev</span>
-                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                        <path d="m6 9 6 6 6-6"/>
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.2" aria-hidden="true">
+                        <path d="m6 9 6 6 6-6" />
                       </svg>
                     </button>
                   </div>
@@ -396,8 +406,9 @@
                   <h2>Skill Coverage Map</h2>
                   <button type="button" class="chip-select-btn" data-go="profile">
                     <span id="dashCoverageYear">College</span>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                      <path d="m6 9 6 6 6-6"/>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      aria-hidden="true">
+                      <path d="m6 9 6 6 6-6" />
                     </svg>
                   </button>
                 </div>
@@ -425,11 +436,14 @@
             <div class="bottom-cta-banner">
               <div class="cta-banner-left">
                 <div class="cta-rocket-badge" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z"/>
-                    <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/>
-                    <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/>
-                    <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z" />
+                    <path
+                      d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z" />
+                    <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                    <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
                   </svg>
                 </div>
                 <div>
@@ -459,35 +473,19 @@
               <div class="form-grid">
                 <div class="form-group">
                   <label for="studentName">Full Name <span class="required">*</span></label>
-                  <input
-                    type="text"
-                    id="studentName"
-                    name="studentName"
-                    placeholder="e.g., Ananya Sharma"
-                    required
-                  />
+                  <input type="text" id="studentName" name="studentName" placeholder="e.g., Ananya Sharma" required />
                 </div>
 
                 <div class="form-group">
                   <label for="collegeName">College or University <span class="required">*</span></label>
-                  <input
-                    type="text"
-                    id="collegeName"
-                    name="collegeName"
-                    placeholder="e.g., National Institute of Technology"
-                    required
-                  />
+                  <input type="text" id="collegeName" name="collegeName"
+                    placeholder="e.g., National Institute of Technology" required />
                 </div>
 
                 <div class="form-group">
                   <label for="degreeMajor">Degree / Branch <span class="required">*</span></label>
-                  <input
-                    type="text"
-                    id="degreeMajor"
-                    name="degreeMajor"
-                    placeholder="e.g., B.Tech Computer Science"
-                    required
-                  />
+                  <input type="text" id="degreeMajor" name="degreeMajor" placeholder="e.g., B.Tech Computer Science"
+                    required />
                 </div>
 
                 <div class="form-group">
@@ -505,12 +503,8 @@
 
               <div class="form-group">
                 <label for="learningGoalNote">Semester Focus or Goal (Optional)</label>
-                <textarea
-                  id="learningGoalNote"
-                  name="learningGoalNote"
-                  rows="3"
-                  placeholder="e.g., Prepare for summer internships or build my first portfolio project."
-                ></textarea>
+                <textarea id="learningGoalNote" name="learningGoalNote" rows="3"
+                  placeholder="e.g., Prepare for summer internships or build my first portfolio project."></textarea>
               </div>
 
               <p id="profileError" class="form-error" role="alert" aria-live="polite"></p>
@@ -617,14 +611,8 @@
                   </div>
                 </div>
 
-                <div
-                  class="progress-track"
-                  role="progressbar"
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                  aria-valuenow="0"
-                  id="readinessBarTrack"
-                >
+                <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"
+                  id="readinessBarTrack">
                   <div class="progress-fill" id="readinessBarFill"></div>
                 </div>
               </div>
@@ -722,6 +710,48 @@
               </div>
             </div>
           </section>
+          <!-- 7. AI Career Assistant -->
+          <section id="section-ai-assistant" class="page-section" aria-labelledby="ai-assistant-title">
+
+            <div class="section-header">
+              <span class="pill-badge">Powered by Gemini AI</span>
+              <h2 id="ai-assistant-title">AI Career Assistant</h2>
+              <p class="section-subtitle">
+                Ask questions about programming, career paths, skills and learning plans.
+              </p>
+            </div>
+
+            <div class="dash-card ai-chat-card">
+
+              <div class="ai-chat-header">
+                <div>
+                  <h3>SkillBridge AI</h3>
+                  <p>Your personal learning assistant</p>
+                </div>
+                <span class="ai-status">AI Online</span>
+              </div>
+
+              <div id="aiChatMessages" class="ai-chat-messages" aria-live="polite">
+                <div class="ai-message ai-message-bot">
+                  Hello! I'm SkillBridge AI. Ask me anything about your
+                  learning journey or career goals.
+                </div>
+              </div>
+
+              <form id="aiChatForm" class="ai-chat-form">
+                <input type="text" id="aiChatInput" placeholder="Ask your career question..." maxlength="2000"
+                  required />
+                <button type="submit" id="aiSendBtn" class="btn btn-primary">
+                  Send
+                </button>
+              </form>
+
+              <p class="ai-chat-note">
+                AI responses can sometimes be inaccurate. Verify important information.
+              </p>
+
+            </div>
+          </section>
         </main>
       </div>
     </div>
@@ -729,4 +759,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>

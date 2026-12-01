@@ -110,6 +110,10 @@ const SECTION_META = {
   roadmap: {
     title: "Learning Path",
     subtitle: "Follow your personalized weekly roadmap and track progress"
+  },
+  "ai-assistant": {
+    title: "AI Career Assistant",
+    subtitle: "Get personalized learning and career guidance powered by Gemini"
   }
 };
 
@@ -540,8 +544,64 @@ function attachEventListeners() {
   });
 
   resetAllBtn.addEventListener("click", handleResetAll);
-}
+  // Gemini AI Career Assistant
+  // Gemini AI Career Assistant
+  const aiChatForm = document.getElementById("aiChatForm");
+  const aiChatInput = document.getElementById("aiChatInput");
+  const aiChatMessages = document.getElementById("aiChatMessages");
+  const aiSendBtn = document.getElementById("aiSendBtn");
 
+  if (aiChatForm && aiChatInput && aiChatMessages && aiSendBtn) {
+    aiChatForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      const message = aiChatInput.value.trim();
+      if (!message) return;
+
+      const userMessage = document.createElement("div");
+      userMessage.className = "ai-message ai-message-user";
+      userMessage.textContent = message;
+      aiChatMessages.appendChild(userMessage);
+
+      aiChatInput.value = "";
+      aiSendBtn.disabled = true;
+      aiSendBtn.textContent = "Thinking...";
+
+      const loadingMessage = document.createElement("div");
+      loadingMessage.className = "ai-message ai-message-bot";
+      loadingMessage.textContent = "SkillBridge AI is thinking...";
+      aiChatMessages.appendChild(loadingMessage);
+
+      aiChatMessages.scrollTop = aiChatMessages.scrollHeight;
+
+      try {
+        const response = await fetch(`${API_BASE}/ai/chat`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message })
+        });
+
+        const result = await response.json();
+
+        if (!response.ok) {
+          throw new Error(result.error || "Unable to get AI response.");
+        }
+
+        loadingMessage.textContent =
+          result.reply || "No response was returned.";
+
+      } catch (error) {
+        loadingMessage.textContent =
+          error.message || "Unable to contact SkillBridge AI.";
+      } finally {
+        aiSendBtn.disabled = false;
+        aiSendBtn.textContent = "Send";
+        aiChatMessages.scrollTop = aiChatMessages.scrollHeight;
+        aiChatInput.focus();
+      }
+    });
+  }
+}
 // =========================================================
 // Dashboard Rendering (Reference Visual Match)
 // =========================================================
