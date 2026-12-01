@@ -5,6 +5,7 @@
 import os
 from flask import Flask, jsonify, request, send_from_directory
 from database import Database
+from google import genai
 
 FRONTEND_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 ALLOWED_FRONTEND_FILES = {"index.html", "style.css", "script.js"}
@@ -223,6 +224,68 @@ def get_analysis(profile_id, role_id):
         200,
     )
 
+
+# ─── Gemini AI Career Assistant ────────────────────────────────
+
+@app.route("/api/ai/chat", methods=["POST"])
+def ai_chat():
+    """Send a student's career question to Gemini and return its response."""
+
+    data = request.get_json(silent=True)
+
+    if not data:
+        return jsonify({"error": "Request body is required"}), 400
+
+    message = str(data.get("message", "")).strip()
+
+    if not message:
+        return jsonify({"error": "Please enter a message"}), 400
+
+    if len(message) > 2000:
+        return jsonify({"error": "Message is too long. Maximum 2000 characters."}), 400
+
+    api_key = os.environ.get("GEMINI_API_KEY")
+
+    if not api_key:
+        return jsonify({"error": "Gemini API key is not configured"}), 503
+
+    try:
+        client = genai.Client(api_key=api_key)
+
+        response = client.models.generate_content(
+            model="gemini-3.5-flash-lite",
+            contents=message,
+            config={
+                "system_instruction": (
+                    "You are SkillBridge AI, a helpful career and learning "
+                    "assistant for college students. Help students understand "
+                    "programming, technology, career paths, skill gaps and "
+                    "learning plans. Give beginner-friendly, practical and "
+                    "structured explanations. Do not claim that a student "
+                    "has skills or qualifications that they have not provided. "
+                    "Do not ask students to share passwords, API keys or "
+                    "sensitive personal information."
+                ),
+                "temperature": 0.7,
+                "max_output_tokens": 800
+            }
+        )
+
+        answer = response.text
+
+        if not answer:
+            return jsonify({"error": "Gemini returned an empty response"}), 502
+
+        return jsonify({
+            "reply": answer,
+            "model": "gemini-3.5-flash-lite"
+        }), 200
+
+    except Exception:
+        app.logger.exception("Gemini API request failed")
+        return jsonify({
+            "error": "Unable to get an AI response. Please try again."
+        }), 502
 
 if __name__ == "__main__":
     print("SkillBridge backend running at http://127.0.0.1:5000")
